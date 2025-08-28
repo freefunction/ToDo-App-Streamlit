@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+
+# User data
+todos.json
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+
+# Gemini file
+GEMINI.md
