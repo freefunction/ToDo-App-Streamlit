@@ -17,8 +17,8 @@ A simple and elegant Todo app built with Streamlit.
 1.  **Clone the repository:**
 
     ```bash
-    git clone <repository-url>
-    cd <repository-directory>
+    git clone https://github.com/freefunction/ToDo-App-Streamlit.git
+    cd ToDo-App-Streamlit
     ```
 
 2.  **Create and activate a virtual environment:**
